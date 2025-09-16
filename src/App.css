@@ -1,0 +1,85 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes logo-spin1 {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(1) .logo {
+    animation: logo-spin 2s linear infinite;
+  }
+  a:nth-of-type(2) .logo {
+    animation: logo-spin1 1s linear infinite;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+.search-container {
+  display: flex;
+  justify-content: center; 
+  margin-top: 50px;       
+}
+
+
+.search-box {
+  padding: 10px 40px 10px 15px; 
+  width: 250px;
+  border-radius: 25px;          
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  
+  
+  background-image: url('/search.png');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 20px 20px; 
+  
+  transition: box-shadow 0.3s;
+}
+
+
+.search-box:focus {
+  box-shadow: 0 0 8px rgba(1, 16, 47, 0.984);
+  border-color: #888;
+}
